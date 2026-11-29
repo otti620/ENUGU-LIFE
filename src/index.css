@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Chakra Petch', sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  /* Theme 042 Gold (Default) */
+  [data-ui-theme="gold"] {
+    --accent: #f59e0b;
+    --surface: #0b0e14;
+    --card: #0d1118;
+  }
+
+  /* Theme Coal Night */
+  [data-ui-theme="night"] {
+    --accent: #06b6d4;
+    --surface: #090d16;
+    --card: #0e1626;
+  }
+
+  /* Theme Udi Breeze */
+  [data-ui-theme="breeze"] {
+    --accent: #10b981;
+    --surface: #071310;
+    --card: #0d1f1b;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: var(--font-sans);
+    background-color: var(--surface, #0b0e14);
+    color: #f8fafc;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
